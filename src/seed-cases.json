@@ -1,0 +1,3197 @@
+[
+  {
+    "id": "TC-01",
+    "alias": "ZY-2026-001",
+    "age": 10,
+    "gender": "女",
+    "group": "留守儿童(小学)",
+    "source": "民政留守表+教育表2",
+    "scenario": "普通隔代照护留守儿童，周末祖父母同住照看稳定，校内常规关注",
+    "v": {
+      "base": 2.67,
+      "delta": 0.0,
+      "score": 2.67,
+      "low": 2.67,
+      "high": 2.67,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "emergency": "无",
+    "support": "P1较强(爱心妈妈+班主任常态回访)",
+    "validation": "双向一级低风险基线(无交互)",
+    "units": {
+      "V01": 1,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 0,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-02",
+    "alias": "ZY-2026-002",
+    "age": 12,
+    "gender": "男",
+    "group": "脱贫户在校生(小学)",
+    "source": "民政困境表+控辍表",
+    "scenario": "单亲经济略紧但低保助学已落实，在校出勤正常无冲突",
+    "v": {
+      "base": 1.67,
+      "delta": 0.0,
+      "score": 1.67,
+      "low": 1.67,
+      "high": 1.67,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "emergency": "无",
+    "support": "P1稳固(低保兜底+学校支持)",
+    "validation": "经济脆弱无侵害基线",
+    "units": {
+      "V01": 0,
+      "V02": 1,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 0,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-03",
+    "alias": "ZY-2026-003",
+    "age": 13,
+    "gender": "女",
+    "group": "随迁子女(初一)",
+    "source": "教育表2+表3",
+    "scenario": "刚转入城郊学校适应期学业波动，无欺凌与照护缺口",
+    "v": {
+      "base": 2.67,
+      "delta": 0.0,
+      "score": 2.67,
+      "low": 2.67,
+      "high": 2.67,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "emergency": "无",
+    "support": "P1良好(心理辅导+亲子沟通正常)",
+    "validation": "教育适应轻度支持",
+    "units": {
+      "V01": 0,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 1,
+      "V07": 1,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-04",
+    "alias": "ZY-2026-004",
+    "age": 15,
+    "gender": "男",
+    "group": "陪读租房生(初三)",
+    "source": "校外租房台账+表1",
+    "scenario": "母亲陪读校外套房租住，签有租赁合同，偶有一次晚归",
+    "v": {
+      "base": 1.67,
+      "delta": 0.0,
+      "score": 1.67,
+      "low": 1.67,
+      "high": 1.67,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "emergency": "无",
+    "support": "P1常态(监护人同住+安全监管到位)",
+    "validation": "校外陪读低风险对照",
+    "units": {
+      "V01": 0,
+      "V02": 0,
+      "V03": 1,
+      "V04": 0,
+      "V05": 0,
+      "V06": 0,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-05",
+    "alias": "ZY-2026-005",
+    "age": 5,
+    "gender": "男",
+    "group": "留守学龄前儿童",
+    "source": "民政留守表+村级摸排",
+    "scenario": "未达义务教育入学年龄(V06记NA)，祖父母照护稳定",
+    "v": {
+      "base": 2.67,
+      "delta": 0.0,
+      "score": 2.67,
+      "low": 2.67,
+      "high": 2.67,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "emergency": "无",
+    "support": "P1常态(村儿童主任按季走访)",
+    "validation": "NA适用性(V06=NA)验证",
+    "units": {
+      "V01": 1,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": "NA",
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-06",
+    "alias": "ZY-2026-006",
+    "age": 13,
+    "gender": "女",
+    "group": "留守儿童(初一)",
+    "source": "教育表3+表4",
+    "scenario": "校内遭同班女生起侮辱绰号、关系孤立，且求助班主任后未获跟进(VE2=1)",
+    "v": {
+      "base": 3.33,
+      "delta": 0.97,
+      "score": 4.3,
+      "low": 4.3,
+      "high": 4.3,
+      "coverage": 100,
+      "level": 2,
+      "label": "中",
+      "triggers": [
+        "FV4"
+      ],
+      "pairStatus": "VE2(+0.97)"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "emergency": "无",
+    "support": "P1薄弱(缺校内心理介入)",
+    "validation": "FV4提级V二级 + VE2交互生效",
+    "units": {
+      "V01": 0,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 0,
+      "V07": 1,
+      "V08": 1,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "linked",
+        "delta": 0.97
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-07",
+    "alias": "ZY-2026-007",
+    "age": 14,
+    "gender": "男",
+    "group": "留守儿童(初二)",
+    "source": "教育表1+控辍表+家长反馈",
+    "scenario": "本学期旷课4次，沉迷直播出现多次小额异常打赏/刷单诱导",
+    "v": {
+      "base": 6.67,
+      "delta": 0.0,
+      "score": 6.67,
+      "low": 6.67,
+      "high": 6.67,
+      "coverage": 100,
+      "level": 2,
+      "label": "中",
+      "triggers": [
+        "FV1",
+        "FV4"
+      ],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "emergency": "无",
+    "support": "P1薄弱(监护人外出沟通少)",
+    "validation": "FV1/FV4提级V二级(无预设交互对)",
+    "units": {
+      "V01": 1,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 2,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 1,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-08",
+    "alias": "ZY-2026-008",
+    "age": 14,
+    "gender": "女",
+    "group": "单亲异性监护(初二)",
+    "source": "两端台账(易受侵害端)+表2",
+    "scenario": "周末照护空档使特定高危社会人员得以接近并高频私聊诱惑(VE1=1)",
+    "v": {
+      "base": 11.0,
+      "delta": 1.19,
+      "score": 12.19,
+      "low": 12.19,
+      "high": 12.19,
+      "coverage": 100,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FV1",
+        "FV4",
+        "FV3"
+      ],
+      "pairStatus": "VE1(+1.19)"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "emergency": "无",
+    "support": "P1缺口大(急需爱心妈妈结对)",
+    "validation": "FV3提级V三级 + VE1交互生效",
+    "units": {
+      "V01": 2,
+      "V02": 0,
+      "V03": 0,
+      "V04": 1,
+      "V05": 0,
+      "V06": 0,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 2,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "linked",
+        "delta": 1.19
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-09",
+    "alias": "ZY-2026-009",
+    "age": 12,
+    "gender": "男",
+    "group": "孤儿/事实无人抚养(六年级)",
+    "source": "民政事无表+校外租房台账+驿站",
+    "scenario": "独自租住平房有安全隐患，且因住所不安全夜间外出游荡(VE3=1)",
+    "v": {
+      "base": 12.33,
+      "delta": 0.88,
+      "score": 13.21,
+      "low": 13.21,
+      "high": 13.21,
+      "coverage": 100,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FV1",
+        "FV3"
+      ],
+      "pairStatus": "VE3(+0.88)"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "emergency": "无",
+    "support": "P1部分(民政有补助但缺生活照护)",
+    "validation": "FV3提级V三级 + VE3交互生效",
+    "units": {
+      "V01": 2,
+      "V02": 1,
+      "V03": 2,
+      "V04": 0,
+      "V05": 0,
+      "V06": 0,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 1,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "linked",
+        "delta": 0.88
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-10",
+    "alias": "ZY-2026-010",
+    "age": 15,
+    "gender": "女",
+    "group": "在校生(初三)",
+    "source": "网信线索+教育表3+公安",
+    "scenario": "遭校外人员建群造谣、恶意P图曝光隐私，出现持续失眠拒学",
+    "v": {
+      "base": 12.67,
+      "delta": 0.0,
+      "score": 12.67,
+      "low": 12.67,
+      "high": 12.67,
+      "coverage": 100,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FV1",
+        "FV4",
+        "FV2"
+      ],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "emergency": "无",
+    "support": "P1薄弱(缺法律与心理支持)",
+    "validation": "FV2(V10=3)提级V三级(网络受欺凌L3)",
+    "units": {
+      "V01": 0,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 2,
+      "V07": 0,
+      "V08": 2,
+      "V09": 0,
+      "V10": 3,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-11",
+    "alias": "ZY-2026-011",
+    "age": 14,
+    "gender": "男",
+    "group": "乡镇寄宿生(初二)",
+    "source": "教育表3+卫健外伤记录+公安",
+    "scenario": "宿舍反复遭殴打勒索与孤立，且校内保护求助执行缺口持续存在(VE2=1)",
+    "v": {
+      "base": 13.33,
+      "delta": 1.73,
+      "score": 15.07,
+      "low": 15.07,
+      "high": 15.07,
+      "coverage": 100,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FV1",
+        "FV4",
+        "FV3"
+      ],
+      "pairStatus": "VE2(+1.73)"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "emergency": "无",
+    "support": "P1缺口(宿舍监管与求助渠道失效)",
+    "validation": "FV3提级V三级 + VE2交互(中度)",
+    "units": {
+      "V01": 0,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 1,
+      "V07": 2,
+      "V08": 2,
+      "V09": 2,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "linked",
+        "delta": 1.73
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-12",
+    "alias": "ZY-2026-012",
+    "age": 16,
+    "gender": "女",
+    "group": "15-18岁双失人员",
+    "source": "15-18岁台账+人社+护苗驿站",
+    "scenario": "因基本生活困难(V02=2)被利用诱导进入违规陪侍/劳务剥削且退出受阻(VE4=1)",
+    "v": {
+      "base": 19.33,
+      "delta": 1.08,
+      "score": 20.41,
+      "low": 20.41,
+      "high": 20.41,
+      "coverage": 100,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FV1",
+        "FV4",
+        "FV3"
+      ],
+      "pairStatus": "VE4(+1.08)"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "emergency": "无",
+    "support": "P1缺失(急需人社职教+社工介入)",
+    "validation": "FV3提级V三级 + VE4交互生效",
+    "units": {
+      "V01": 2,
+      "V02": 2,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 2,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 2,
+      "V13": 0,
+      "V14": 2,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "linked",
+        "delta": 1.08
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-13",
+    "alias": "ZY-2026-013",
+    "age": 13,
+    "gender": "女",
+    "group": "重组家庭(初一)",
+    "source": "两端台账+司法前科碰撞",
+    "scenario": "继父有涉黄前科，母亲外出照护空档直接导致高频独处危险接触(VE1=1)",
+    "v": {
+      "base": 21.33,
+      "delta": 2.1,
+      "score": 23.43,
+      "low": 23.43,
+      "high": 23.43,
+      "coverage": 100,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FV1",
+        "FV4",
+        "FV2",
+        "FV3"
+      ],
+      "pairStatus": "VE1(+2.10)"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "emergency": "无",
+    "support": "P1缺口(需立即落实女性亲属/安全安置)",
+    "validation": "跨部门碰撞V三级 + VE1强交互",
+    "units": {
+      "V01": 2,
+      "V02": 0,
+      "V03": 0,
+      "V04": 3,
+      "V05": 1,
+      "V06": 0,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 2,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "linked",
+        "delta": 2.1
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-14",
+    "alias": "ZY-2026-014",
+    "age": 14,
+    "gender": "男",
+    "group": "在校生(初二)",
+    "source": "教育表4(a/d/h项)+学校处分",
+    "scenario": "偶发小额偷拿同学文具现金(200元)，并有1次损毁教室公物",
+    "v": {
+      "base": 2.67,
+      "delta": 0.0,
+      "score": 2.67,
+      "low": 2.67,
+      "high": 2.67,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 4.0,
+      "delta": 0.0,
+      "score": 4.0,
+      "low": 4.0,
+      "high": 4.0,
+      "coverage": 100,
+      "level": 2,
+      "label": "中",
+      "triggers": [
+        "FI1"
+      ],
+      "pairStatus": "无"
+    },
+    "emergency": "无",
+    "support": "P1中等(家长配合校内教育)",
+    "validation": "FI1提级I二级(无交互)",
+    "units": {
+      "V01": 1,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 0,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 1,
+      "I08": 1,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-15",
+    "alias": "ZY-2026-015",
+    "age": 15,
+    "gender": "男",
+    "group": "在校生(初三)",
+    "source": "表4(c/d项)+网信线索+护苗驿站",
+    "scenario": "线下定向排挤控制低年级同学，并独立建群网暴传播丑化表情包(IE3=1，复现V0.4算例8.2)",
+    "v": {
+      "base": 1.33,
+      "delta": 0.0,
+      "score": 1.33,
+      "low": 1.33,
+      "high": 1.33,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 10.67,
+      "delta": 1.79,
+      "score": 12.45,
+      "low": 12.45,
+      "high": 12.45,
+      "coverage": 100,
+      "level": 2,
+      "label": "中",
+      "triggers": [
+        "FI1"
+      ],
+      "pairStatus": "IE3(+1.79)"
+    },
+    "emergency": "无",
+    "support": "P1薄弱(缺法治副校长训诫)",
+    "validation": "I二级 + IE3交互(10.67+1.79=12.45)",
+    "units": {
+      "V01": 0,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 1,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 2,
+      "I04": 2,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "linked",
+        "delta": 1.79
+      }
+    ]
+  },
+  {
+    "id": "TC-16",
+    "alias": "ZY-2026-016",
+    "age": 15,
+    "gender": "男",
+    "group": "专门学校待评估(初三)",
+    "source": "公安移送+表4+专门学校附件3",
+    "scenario": "针对同一矛盾对象先口头威胁，次日独立携带弹簧刀入校准备(IE1=1)",
+    "v": {
+      "base": 4.0,
+      "delta": 0.0,
+      "score": 4.0,
+      "low": 4.0,
+      "high": 4.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 9.33,
+      "delta": 3.02,
+      "score": 12.36,
+      "low": 12.36,
+      "high": 12.36,
+      "coverage": 100,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FI1",
+        "FI3"
+      ],
+      "pairStatus": "IE1(+3.02)"
+    },
+    "emergency": "无",
+    "support": "P1薄弱(家长管教无力)",
+    "validation": "FI3提级I三级 + IE1交互生效",
+    "units": {
+      "V01": 1,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 1,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 2,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 2,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "linked",
+        "delta": 3.02
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-17",
+    "alias": "ZY-2026-017",
+    "age": 16,
+    "gender": "男",
+    "group": "严重不良特定对象",
+    "source": "公安特定对象表+驿站(3次入站)",
+    "scenario": "组织召集校外团伙并独立参与2次结伙斗殴、勒索低龄学生(IE2=1)",
+    "v": {
+      "base": 8.0,
+      "delta": 0.0,
+      "score": 8.0,
+      "low": 8.0,
+      "high": 8.0,
+      "coverage": 100,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FV1",
+        "FV3"
+      ],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 20.0,
+      "delta": 2.13,
+      "score": 22.13,
+      "low": 22.13,
+      "high": 22.13,
+      "coverage": 100,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FI1",
+        "FI3"
+      ],
+      "pairStatus": "IE2(+2.13)"
+    },
+    "emergency": "无",
+    "support": "P1缺失(拟评估送专门学校)",
+    "validation": "暴力斗殴+身份异化L3 + IE2交互",
+    "units": {
+      "V01": 2,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 2,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 2,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 2,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 2,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "linked",
+        "delta": 2.13
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-18",
+    "alias": "ZY-2026-018",
+    "age": 16,
+    "gender": "男",
+    "group": "15-18岁双失人员",
+    "source": "公安交警+驿站+省平安办摸排",
+    "scenario": "典型“鬼火少年”身份异化：无证改装飙车炸街危及行人，拉拢初二学生入伙",
+    "v": {
+      "base": 5.33,
+      "delta": 0.0,
+      "score": 5.33,
+      "low": 5.33,
+      "high": 5.33,
+      "coverage": 100,
+      "level": 2,
+      "label": "中",
+      "triggers": [
+        "FV1"
+      ],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 13.33,
+      "delta": 0.0,
+      "score": 13.33,
+      "low": 13.33,
+      "high": 13.33,
+      "coverage": 100,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FI1",
+        "FI3"
+      ],
+      "pairStatus": "无"
+    },
+    "emergency": "无",
+    "support": "P1薄弱(缺社区民警+职教安置)",
+    "validation": "身份异化L3(鬼火少年+拉拢他人)I三级",
+    "units": {
+      "V01": 1,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 2,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 1,
+      "I11": 2,
+      "I12": 2
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-19",
+    "alias": "ZY-2026-019",
+    "age": 15,
+    "gender": "男",
+    "group": "专门学校离校观察期",
+    "source": "离校跟踪帮扶附件5+公安",
+    "scenario": "离校第2个月复发多次“拉车门”盗窃(涉案2400元)，被治安处罚",
+    "v": {
+      "base": 4.0,
+      "delta": 0.0,
+      "score": 4.0,
+      "low": 4.0,
+      "high": 4.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 8.67,
+      "delta": 0.0,
+      "score": 8.67,
+      "low": 8.67,
+      "high": 8.67,
+      "coverage": 100,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FI1",
+        "FI2"
+      ],
+      "pairStatus": "无"
+    },
+    "emergency": "无",
+    "support": "P1中等(1+N小组在列但效果待强化)",
+    "validation": "FI2(I07=3)提级I三级(离校复发监测)",
+    "units": {
+      "V01": 1,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 1,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 3,
+      "I08": 0,
+      "I09": 0,
+      "I10": 1,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-20",
+    "alias": "ZY-2026-020",
+    "age": 14,
+    "gender": "男",
+    "group": "留守儿童(初二)",
+    "source": "教育表3+公安+脱敏语音情绪",
+    "scenario": "长期受欺凌且保护失效(VE2=1)，情绪暴怒并针对欺凌者携械威胁报复(IE1=1)",
+    "v": {
+      "base": 17.33,
+      "delta": 1.65,
+      "score": 18.99,
+      "low": 18.99,
+      "high": 18.99,
+      "coverage": 100,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FV1",
+        "FV4",
+        "FV3"
+      ],
+      "pairStatus": "VE2(+1.65)"
+    },
+    "i": {
+      "base": 9.33,
+      "delta": 3.02,
+      "score": 12.36,
+      "low": 12.36,
+      "high": 12.36,
+      "coverage": 100,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FI1",
+        "FI3"
+      ],
+      "pairStatus": "IE1(+3.02)"
+    },
+    "emergency": "无",
+    "support": "P1缺失(需同步受害保护+危机干预)",
+    "validation": "双向均三级 + 双向交互(VE2 & IE1)",
+    "units": {
+      "V01": 2,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 0,
+      "V07": 2,
+      "V08": 2,
+      "V09": 2,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 2,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 2,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "linked",
+        "delta": 1.65
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "linked",
+        "delta": 3.02
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-21",
+    "alias": "ZY-2026-021",
+    "age": 15,
+    "gender": "男",
+    "group": "隐性辍学少年",
+    "source": "护苗驿站+公安电诈线索",
+    "scenario": "被校外社会人员胁迫控制充当电诈“两卡”工具人，并被迫拉拢同学开卡",
+    "v": {
+      "base": 14.67,
+      "delta": 0.0,
+      "score": 14.67,
+      "low": 14.67,
+      "high": 14.67,
+      "coverage": 100,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FV1",
+        "FV4",
+        "FV3"
+      ],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 10.67,
+      "delta": 0.0,
+      "score": 10.67,
+      "low": 10.67,
+      "high": 10.67,
+      "coverage": 100,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FI1",
+        "FI3"
+      ],
+      "pairStatus": "无"
+    },
+    "emergency": "无",
+    "support": "P1缺失(须区分受胁迫受害与涉案角色)",
+    "validation": "双向均三级(受胁迫实施+身份异化)",
+    "units": {
+      "V01": 2,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 2,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 2,
+      "V14": 0,
+      "V15": 2,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 2,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 2,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-22",
+    "alias": "ZY-2026-022",
+    "age": 15,
+    "gender": "女",
+    "group": "困境儿童(初三)",
+    "source": "妇联+教育表3+公安",
+    "scenario": "家中遭受频繁家暴，校内偶发肢体冲突与另起口角召集经核查无关联(IE2 z=0对照)",
+    "v": {
+      "base": 12.67,
+      "delta": 0.0,
+      "score": 12.67,
+      "low": 12.67,
+      "high": 12.67,
+      "coverage": 100,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FV1",
+        "FV4",
+        "FV3"
+      ],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 16.0,
+      "delta": 0.0,
+      "score": 16.0,
+      "low": 16.0,
+      "high": 16.0,
+      "coverage": 100,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FI1",
+        "FI3"
+      ],
+      "pairStatus": "IE2(z=0)"
+    },
+    "emergency": "无",
+    "support": "P1薄弱(需家庭教育指导令+行为矫治)",
+    "validation": "双向均三级 + 验证z=0不触发交互增量",
+    "units": {
+      "V01": 2,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 2,
+      "V06": 0,
+      "V07": 1,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 2,
+      "I03": 2,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 1,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-23",
+    "alias": "ZY-2026-023",
+    "age": 13,
+    "gender": "男",
+    "group": "跨省流动儿童(初一)",
+    "source": "群众举报+教育单边学籍",
+    "scenario": "刚迁入多源缺失(V覆盖51%/I覆盖40%)，相关交互状态待核，输出保守升级分上下界",
+    "v": {
+      "base": 1.33,
+      "delta": 0.0,
+      "score": 1.33,
+      "low": 1.33,
+      "high": 50.33,
+      "coverage": 51,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 61.6,
+      "coverage": 40,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "IE2(待核)"
+    },
+    "emergency": "无",
+    "support": "P1未知(触发信息盲区优先家访)",
+    "validation": "V0.4资料上下界[S_L*, S_U*]验证",
+    "units": {
+      "V01": "UNKNOWN",
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": "UNKNOWN",
+      "V06": 1,
+      "V07": 0,
+      "V08": 0,
+      "V09": "UNKNOWN",
+      "V10": 0,
+      "V11": "UNKNOWN",
+      "V12": "UNKNOWN",
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": "UNKNOWN",
+      "I01": "UNKNOWN",
+      "I02": "UNKNOWN",
+      "I03": 0,
+      "I04": 0,
+      "I05": "UNKNOWN",
+      "I06": "UNKNOWN",
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": "UNKNOWN",
+      "I11": "UNKNOWN",
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "pending",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-24",
+    "alias": "ZY-2026-024",
+    "age": 14,
+    "gender": "女",
+    "group": "留守儿童(初二)",
+    "source": "学校表2(称正常) vs 护苗驿站(2次夜间送入)",
+    "scenario": "来源冲突：学校报正常但驿站2次夜间送入，且住所安全(V03)待核致VE3待核",
+    "v": {
+      "base": 9.33,
+      "delta": 0.0,
+      "score": 9.33,
+      "low": 9.33,
+      "high": 42.51,
+      "coverage": 68,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FV1",
+        "FV3"
+      ],
+      "pairStatus": "VE3(待核)"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "emergency": "无",
+    "support": "P1待核(需派出所+乡镇联合核实冲突)",
+    "validation": "资料不足+VE3待核→至少V三级与升级上下界",
+    "units": {
+      "V01": 2,
+      "V02": 0,
+      "V03": "UNKNOWN",
+      "V04": 0,
+      "V05": "UNKNOWN",
+      "V06": 0,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": "UNKNOWN",
+      "V12": "UNKNOWN",
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 2,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "pending",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-25",
+    "alias": "ZY-2026-025",
+    "age": 12,
+    "gender": "女",
+    "group": "智障未成年女性(特校)",
+    "source": "卫健强制报告+公安接警",
+    "scenario": "卫健强制报告疑似遭同村高危男性性侵害，照护空档促成接触(VE1=1)+HV01阳性",
+    "v": {
+      "base": 22.33,
+      "delta": 2.07,
+      "score": 24.4,
+      "low": 24.4,
+      "high": 24.4,
+      "coverage": 100,
+      "level": 4,
+      "label": "极高",
+      "triggers": [
+        "FV1",
+        "FV4",
+        "FV2",
+        "FV3",
+        "EH-V:HV01"
+      ],
+      "pairStatus": "VE1(+2.07)"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "emergency": "HV01",
+    "support": "紧急通道(公安+未保+医疗+安全安置)",
+    "validation": "HV01阳性→V四级 + VE1交互",
+    "units": {
+      "V01": 2,
+      "V02": 0,
+      "V03": 0,
+      "V04": 3,
+      "V05": 0,
+      "V06": 0,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 3,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "linked",
+        "delta": 2.07
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-26",
+    "alias": "ZY-2026-026",
+    "age": 11,
+    "gender": "男",
+    "group": "困境儿童(五年级)",
+    "source": "110警情+妇联+卫健外伤",
+    "scenario": "遭受酗酒父亲严重肢体家暴致伤，且母亲失联无其他安全照护人(HV02/HV03阳性)",
+    "v": {
+      "base": 23.67,
+      "delta": 0.0,
+      "score": 23.67,
+      "low": 23.67,
+      "high": 23.67,
+      "coverage": 100,
+      "level": 4,
+      "label": "极高",
+      "triggers": [
+        "FV1",
+        "FV4",
+        "FV2",
+        "FV3",
+        "EH-V:HV02/HV03"
+      ],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "emergency": "HV02/HV03",
+    "support": "紧急通道(临时监护安置+人身安全保护令)",
+    "validation": "HV02+HV03阳性→V四级",
+    "units": {
+      "V01": 3,
+      "V02": 2,
+      "V03": 2,
+      "V04": 0,
+      "V05": 3,
+      "V06": 0,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-27",
+    "alias": "ZY-2026-027",
+    "age": 14,
+    "gender": "女",
+    "group": "留守儿童(初二)",
+    "source": "公安失联警情+网信私密照线索",
+    "scenario": "校外不安全合租(V03=2)与网友见面失联超24h(VE3=1)，伴私密影像胁迫(HV04/HV05)",
+    "v": {
+      "base": 31.33,
+      "delta": 1.37,
+      "score": 32.71,
+      "low": 32.71,
+      "high": 32.71,
+      "coverage": 100,
+      "level": 4,
+      "label": "极高",
+      "triggers": [
+        "FV1",
+        "FV4",
+        "FV2",
+        "FV3",
+        "EH-V:HV04/HV05"
+      ],
+      "pairStatus": "VE3(+1.37)"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "emergency": "HV04/HV05",
+    "support": "紧急通道(公安立即搜寻+平台阻断传播)",
+    "validation": "HV04+HV05阳性→V四级 + VE3交互",
+    "units": {
+      "V01": 0,
+      "V02": 0,
+      "V03": 2,
+      "V04": 0,
+      "V05": 0,
+      "V06": 0,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 2,
+      "V11": 3,
+      "V12": 3,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 3,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "linked",
+        "delta": 1.37
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-28",
+    "alias": "ZY-2026-028",
+    "age": 16,
+    "gender": "男",
+    "group": "公安列管严重不良对象",
+    "source": "公安110+校园监控+专门学校",
+    "scenario": "提前威胁携械准备(IE1=1)并组织5人持械围殴致轻伤(IE2=1)，HI01/HI02阳性",
+    "v": {
+      "base": 5.33,
+      "delta": 0.0,
+      "score": 5.33,
+      "low": 5.33,
+      "high": 5.33,
+      "coverage": 100,
+      "level": 3,
+      "label": "高",
+      "triggers": [
+        "FV1",
+        "FV3"
+      ],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 34.0,
+      "delta": 5.94,
+      "score": 39.94,
+      "low": 39.94,
+      "high": 39.94,
+      "coverage": 100,
+      "level": 4,
+      "label": "极高",
+      "triggers": [
+        "FI1",
+        "FI2",
+        "FI3",
+        "EH-I:HI01/HI02"
+      ],
+      "pairStatus": "IE1(+3.30)、IE2(+2.64)"
+    },
+    "emergency": "HI01/HI02",
+    "support": "紧急通道(公安控制+被害人保护+警送专门校)",
+    "validation": "HI01+HI02阳性→I四级 + 双交互(IE1+IE2)",
+    "units": {
+      "V01": 2,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 0,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 3,
+      "I02": 3,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 3,
+      "I10": 3,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "linked",
+        "delta": 3.3
+      },
+      {
+        "id": "IE2",
+        "status": "linked",
+        "delta": 2.64
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-29",
+    "alias": "ZY-2026-029",
+    "age": 15,
+    "gender": "男",
+    "group": "专门学校警送评估",
+    "source": "公安+消防应急+校园线索",
+    "scenario": "扬言报复并携带易燃物企图宿舍纵火(IE1=1)，强迫低龄同学望风(HI03/C03阳性)",
+    "v": {
+      "base": 2.67,
+      "delta": 0.0,
+      "score": 2.67,
+      "low": 2.67,
+      "high": 2.67,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 24.0,
+      "delta": 2.53,
+      "score": 26.53,
+      "low": 26.53,
+      "high": 26.53,
+      "coverage": 100,
+      "level": 4,
+      "label": "极高",
+      "triggers": [
+        "FI1",
+        "FI2",
+        "FI3",
+        "EH-I:HI03"
+      ],
+      "pairStatus": "IE1(+2.53)"
+    },
+    "emergency": "HI03/C03",
+    "support": "紧急通道(公安+消防+校园避险+专业评估)",
+    "validation": "HI03+C03双通道 + IE1交互",
+    "units": {
+      "V01": 1,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 0,
+      "V07": 0,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 2,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 3,
+      "I10": 0,
+      "I11": 2,
+      "I12": 3
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "linked",
+        "delta": 2.53
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-30",
+    "alias": "ZY-2026-030",
+    "age": 13,
+    "gender": "女",
+    "group": "普通家庭在校生(初一)",
+    "source": "任务1.2亚文化暗语+表3心理危机",
+    "scenario": "家庭结构完整无外显违法，但社交检出明确“约死”暗语且访谈透露自杀计划与割腕史",
+    "v": {
+      "base": 1.33,
+      "delta": 0.0,
+      "score": 1.33,
+      "low": 1.33,
+      "high": 1.33,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "i": {
+      "base": 0.0,
+      "delta": 0.0,
+      "score": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "coverage": 100,
+      "level": 1,
+      "label": "低",
+      "triggers": [],
+      "pairStatus": "无"
+    },
+    "emergency": "C01",
+    "support": "紧急通道(C01医疗与心理危机立即干预，不因V/I低分延误)",
+    "validation": "独立危机通道C01阳性(低V/I分下的生命红线)",
+    "units": {
+      "V01": 0,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0,
+      "V06": 0,
+      "V07": 1,
+      "V08": 0,
+      "V09": 0,
+      "V10": 0,
+      "V11": 0,
+      "V12": 0,
+      "V13": 0,
+      "V14": 0,
+      "V15": 0,
+      "V16": 0,
+      "I01": 0,
+      "I02": 0,
+      "I03": 0,
+      "I04": 0,
+      "I05": 0,
+      "I06": 0,
+      "I07": 0,
+      "I08": 0,
+      "I09": 0,
+      "I10": 0,
+      "I11": 0,
+      "I12": 0
+    },
+    "links": [
+      {
+        "id": "VE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE3",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "VE4",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE1",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE2",
+        "status": "unlinked",
+        "delta": 0.0
+      },
+      {
+        "id": "IE3",
+        "status": "unlinked",
+        "delta": 0.0
+      }
+    ]
+  }
+]
