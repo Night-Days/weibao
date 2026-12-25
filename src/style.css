@@ -281,7 +281,8 @@ body { background: radial-gradient(ellipse at 88% -12%, #dcefe8 0, transparent 4
 .risk-tag.level-2, .risk-button.level-2 { color: #98611c !important; border-color: #f0d8ad !important; background: #fff0d8 !important; }
 .risk-tag.level-3, .risk-button.level-3 { color: #a35431 !important; border-color: #eccfc0 !important; background: #f8e6d9 !important; }
 .risk-tag.level-4, .risk-button.level-4 { color: #a63c3c !important; border-color: #e8c0bc !important; background: #f8e3e1 !important; }
-.matrix-person.t-tag { min-width: 25px; border-radius: 7px !important; justify-content: center; padding-inline: 5px; box-shadow: none; }
+.matrix-person { min-width: 25px; min-height: 24px; border: 1px solid currentColor; border-radius: 7px; justify-content: center; padding: 2px 5px; box-shadow: none; font: inherit; font-size: 11px; font-weight: 700; line-height: 1; cursor: pointer; }
+.matrix-person:hover, .matrix-person:focus-visible { filter: brightness(.96); outline: 2px solid color-mix(in srgb, currentColor 28%, transparent); outline-offset: 1px; }
 .priority-row .risk-button { box-shadow: none; }
 .priority-row .risk-button:hover { filter: none; }
 

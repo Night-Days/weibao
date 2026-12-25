@@ -216,7 +216,7 @@ function sourceDescription(item) {
               <div class="matrix-label row-label">{{ levelNames[v] }}</div>
               <button v-for="i in matrixLabels" :key="`${v}-${i}`" class="matrix-cell" :class="[`level-${Math.max(v, i)}`, { active: matrixFilter?.v === v && matrixFilter?.i === i }]" :aria-label="`${levelNames[v]}受侵害风险，${levelNames[i]}实施侵害风险，${cases.filter((item) => item.v.level === v && item.i.level === i).length}人`" @click="selectMatrixCell(v, i)">
                 <span class="matrix-count">{{ cases.filter((item) => item.v.level === v && item.i.level === i).length }}</span>
-                <t-tag v-for="item in cases.filter((candidate) => candidate.v.level === v && candidate.i.level === i).slice(0, 5)" :key="item.id" class="risk-tag matrix-person" :class="`level-${isEmergency(item) ? 4 : Math.max(v, i)}`" size="small" :theme="isEmergency(item) ? 'danger' : levelTagTheme(Math.max(v, i))" variant="light" @click.stop="selectPerson(item)">{{ item.id.slice(-2) }}</t-tag>
+                <button v-for="item in cases.filter((candidate) => candidate.v.level === v && candidate.i.level === i).slice(0, 5)" :key="item.id" type="button" class="risk-tag matrix-person" :class="`level-${isEmergency(item) ? 4 : Math.max(v, i)}`" :aria-label="`查看 ${personLabel(item)} ${item.id} 的风险研判`" :title="`查看 ${personLabel(item)} ${item.id} 的风险研判`" @click.stop="selectPerson(item)">{{ item.id.slice(-2) }}</button>
               </button>
             </template>
           </div>
