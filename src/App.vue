@@ -2,10 +2,12 @@
 import { computed, ref } from 'vue';
 import seedCases from './seed-cases.json';
 import { parseWorkbookSheets, readWorkbookSheets, readZipEntries, sheetTable } from './risk-engine.js';
+import { requestModelAssessment } from './review-api.js';
+import { redactAssessmentResults } from './privacy.js';
 
 const levelNames = { 1: '常规关注', 2: '重点关注', 3: '高度关注', 4: '紧急关注' };
 const levelShort = { 1: '一级', 2: '二级', 3: '三级', 4: '四级' };
-const cases = ref(seedCases);
+const cases = ref(redactAssessmentResults(seedCases).cases);
 const loadedFiles = ref(['内置仿真数据']);
 const loadedSheetCount = ref(3);
 const selectedId = ref('TC-25');
@@ -20,6 +22,12 @@ const selectedSheetKeys = ref([]);
 const alignByRow = ref(false);
 const isReading = ref(false);
 const importError = ref('');
+const assessmentMode = ref('rules');
+const accessToken = ref('');
+const isAssessing = ref(false);
+const assessmentNotice = ref('');
+const batchMethod = ref('本地规则研判');
+let assessmentController = null;
 
 const emergencyCodes = (item) => [...new Set(String(item.emergency || '').match(/(?:HV|HI|C)\d{2}/g) || [])];
 const isEmergency = (item) => item.confirmedEmergency ?? emergencyCodes(item).length > 0;
@@ -112,13 +120,37 @@ async function handleFileChange(event) {
   }
 }
 
-function importSelectedSheets() {
+function closePicker() {
+  assessmentController?.abort();
+  pickerVisible.value = false;
+}
+
+async function importSelectedSheets() {
+  if (isAssessing.value) return;
   const selected = new Set(selectedSheetKeys.value);
   const sheets = pendingWorkbooks.value.flatMap((workbook, workbookIndex) => workbook.sheets.filter((_, sheetIndex) => selected.has(`${workbookIndex}:${sheetIndex}`)));
   if (!sheets.length) return;
+  const controller = new AbortController();
+  assessmentController = controller;
+  isAssessing.value = true;
+  importError.value = '';
   try {
-    cases.value = parseWorkbookSheets(sheets, { alignByRow: alignByRow.value && rowAlignmentAvailable.value });
-    loadedFiles.value = pendingWorkbooks.value.filter((_, workbookIndex) => pendingWorkbooks.value[workbookIndex].sheets.some((_, sheetIndex) => selected.has(`${workbookIndex}:${sheetIndex}`))).map((workbook) => workbook.name);
+    const options = { alignByRow: alignByRow.value && rowAlignmentAvailable.value };
+    let result;
+    if (assessmentMode.value === 'model') {
+      result = await requestModelAssessment(sheets, options, accessToken.value, controller.signal);
+    } else {
+      result = { cases: parseWorkbookSheets(sheets, options) };
+    }
+    controller.signal.throwIfAborted();
+    const importedFiles = pendingWorkbooks.value.filter((_, workbookIndex) => pendingWorkbooks.value[workbookIndex].sheets.some((_, sheetIndex) => selected.has(`${workbookIndex}:${sheetIndex}`))).map((workbook) => workbook.name);
+    const redacted = redactAssessmentResults(result.cases, importedFiles);
+    cases.value = redacted.cases;
+    assessmentNotice.value = result.meta?.rulesFallback
+      ? `${result.meta.modelCompleted} 个对象完成模型辅助研判，${result.meta.rulesFallback} 个对象因模型调用或返回校验失败采用规则研判，具体原因可在对象详情查看。`
+      : '';
+    batchMethod.value = assessmentMode.value === 'model' ? `模型辅助研判 · ${result.meta.modelCompleted}/${result.meta.total} 个对象` : '本地规则研判';
+    loadedFiles.value = redacted.sourceFiles;
     loadedSheetCount.value = sheets.length;
     matrixFilter.value = null;
     searchText.value = '';
@@ -128,7 +160,10 @@ function importSelectedSheets() {
     pickerVisible.value = false;
     pendingWorkbooks.value = [];
   } catch (error) {
-    importError.value = `研判失败：${error.message || error}`;
+    if (!controller.signal.aborted) importError.value = `研判失败：${error.message || error}`;
+  } finally {
+    isAssessing.value = false;
+    assessmentController = null;
   }
 }
 
@@ -142,6 +177,11 @@ function selectMatrixCell(v, i) {
 
 function scoreLabel(item, key) {
   return item[key].conclusion || `${levelShort[item[key].level] || '一级'} · ${levelNames[item[key].level] || '常规关注'}`;
+}
+
+function displayScore(value) {
+  const score = Number(value);
+  return (Number.isFinite(score) ? Math.max(0, Math.min(100, score)) : 0).toFixed(2);
 }
 
 function displayEmergency(item) {
@@ -169,7 +209,7 @@ function sourceDescription(item) {
       <div class="top-actions">
         <t-tag theme="primary" variant="light">{{ cases.length }} 个对象已研判</t-tag>
         <input ref="fileInput" class="file-input" type="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" multiple @change="handleFileChange" />
-        <t-button theme="primary" :loading="isReading" @click="openFilePicker">导入多个表格</t-button>
+        <t-button theme="primary" :loading="isReading" :disabled="isAssessing" @click="openFilePicker">导入多个表格</t-button>
       </div>
     </header>
 
@@ -183,6 +223,7 @@ function sourceDescription(item) {
     </section>
 
     <t-alert v-if="importError" theme="error" :message="importError" closable @close="importError = ''" />
+    <t-alert v-if="assessmentNotice" theme="warning" :message="assessmentNotice" closable @close="assessmentNotice = ''" />
 
     <section class="kpi-grid">
       <t-card class="kpi-card" :bordered="false"><div class="kpi-label">完成联合研判</div><div class="kpi-value">{{ cases.length }}</div><div class="kpi-foot">{{ originalRecordCount }} 条原始记录</div></t-card>
@@ -208,16 +249,19 @@ function sourceDescription(item) {
     <section class="dashboard-grid">
       <div class="main-column">
         <t-card class="panel-card" :bordered="false">
-          <div class="section-heading"><div><h2>双向风险分布</h2><p>点击矩阵单元格筛选对应对象</p></div><t-tag theme="default" variant="light">{{ cases.length }} 案</t-tag></div>
+          <div class="section-heading"><div><h2>双向风险分布</h2><p>点击编号查看研判，点击格子空白处筛选对象</p></div><t-tag theme="default" variant="light">{{ cases.length }} 案</t-tag></div>
           <div class="matrix" role="grid" aria-label="受侵害与实施侵害风险矩阵">
             <div class="matrix-corner">受侵害 ↓<br />实施侵害 →</div>
             <div v-for="level in matrixLabels" :key="`head-${level}`" class="matrix-label">{{ levelNames[level] }}</div>
             <template v-for="v in matrixLabels" :key="`row-${v}`">
               <div class="matrix-label row-label">{{ levelNames[v] }}</div>
-              <button v-for="i in matrixLabels" :key="`${v}-${i}`" class="matrix-cell" :class="[`level-${Math.max(v, i)}`, { active: matrixFilter?.v === v && matrixFilter?.i === i }]" :aria-label="`${levelNames[v]}受侵害风险，${levelNames[i]}实施侵害风险，${cases.filter((item) => item.v.level === v && item.i.level === i).length}人`" @click="selectMatrixCell(v, i)">
+              <div v-for="i in matrixLabels" :key="`${v}-${i}`" class="matrix-cell" role="gridcell" :class="[`level-${Math.max(v, i)}`, { active: matrixFilter?.v === v && matrixFilter?.i === i }]">
+                <button type="button" class="matrix-filter" :aria-pressed="matrixFilter?.v === v && matrixFilter?.i === i" :aria-label="`${levelNames[v]}受侵害风险，${levelNames[i]}实施侵害风险，${cases.filter((item) => item.v.level === v && item.i.level === i).length}人`" @click="selectMatrixCell(v, i)"></button>
                 <span class="matrix-count">{{ cases.filter((item) => item.v.level === v && item.i.level === i).length }}</span>
-                <button v-for="item in cases.filter((candidate) => candidate.v.level === v && candidate.i.level === i).slice(0, 5)" :key="item.id" type="button" class="risk-tag matrix-person" :class="`level-${isEmergency(item) ? 4 : Math.max(v, i)}`" :aria-label="`查看 ${personLabel(item)} ${item.id} 的风险研判`" :title="`查看 ${personLabel(item)} ${item.id} 的风险研判`" @click.stop="selectPerson(item)">{{ item.id.slice(-2) }}</button>
-              </button>
+                <div class="matrix-people">
+                  <button v-for="item in cases.filter((candidate) => candidate.v.level === v && candidate.i.level === i)" :key="item.id" type="button" class="risk-tag matrix-person" :class="`level-${isEmergency(item) ? 4 : Math.max(v, i)}`" :aria-label="`查看 ${personLabel(item)} ${item.id} 的风险研判`" :title="`查看 ${personLabel(item)} ${item.id} 的风险研判`" :aria-pressed="selectedId === item.id" @click="selectPerson(item)">{{ item.id.slice(-2) }}</button>
+                </div>
+              </div>
             </template>
           </div>
           <div class="matrix-legend" aria-label="风险等级颜色说明">
@@ -264,11 +308,13 @@ function sourceDescription(item) {
         <t-card v-if="selectedCase" class="detail-card" :bordered="false">
           <div class="detail-banner" :class="`level-${priorityOf(selectedCase)}`"><div class="detail-id">{{ selectedCase.id }}<span v-if="selectedCase.alias"> · {{ selectedCase.alias }}</span></div><div class="detail-title">{{ personLabel(selectedCase) }}</div><div class="detail-meta">{{ [selectedCase.age ? `${selectedCase.age} 岁` : '', selectedCase.gender, selectedCase.group].filter(Boolean).join(' · ') || '按导入内容研判' }}</div><t-tag class="banner-tag risk-tag" :class="`level-${priorityOf(selectedCase)}`" :theme="levelTagTheme(priorityOf(selectedCase))" variant="light">{{ selectedCase.priorityLabel || levelNames[priorityOf(selectedCase)] }}</t-tag></div>
           <div class="detail-content">
+            <p v-if="selectedCase.modelReview?.status === 'completed'" class="model-method">模型辅助研判 · {{ selectedCase.modelReview.model }} · 规则引擎计分</p>
+            <t-alert v-if="selectedCase.modelReview?.status === 'fallback'" theme="warning" :message="selectedCase.modelReview.message" />
             <div class="score-grid">
               <section v-for="key in ['v', 'i']" :key="key" class="score-card" :class="key">
                 <div class="score-caption">{{ key === 'v' ? '受侵害 V' : '实施侵害 I' }}</div><div class="score-heading">{{ scoreLabel(selectedCase, key) }}</div>
-                <t-progress :percentage="Math.max(0, Math.min(100, selectedCase[key].score))" :show-info="false" theme="line" />
-                <div class="score-number">{{ selectedCase[key].score.toFixed(2) }} <small>/ 100</small></div>
+                <t-progress :percentage="Number(displayScore(selectedCase[key].score))" :label="`${displayScore(selectedCase[key].score)}%`" theme="line" />
+                <div class="score-number">{{ displayScore(selectedCase[key].score) }} <small>/ 100</small></div>
                 <div class="score-reason">{{ cleanText(selectedCase[key].reason || selectedCase[key].triggers.join(' · ') || '根据当前导入要素计算') }}</div>
               </section>
             </div>
@@ -278,30 +324,39 @@ function sourceDescription(item) {
             <section v-if="selectedCase.evidence?.length" class="detail-section"><h3>识别线索</h3><div class="evidence-list"><article v-for="(clue, index) in selectedCase.evidence" :key="`${clue.code}-${index}`" class="evidence-item"><div><strong>{{ clue.code }} · {{ clue.name }}</strong><t-tag size="small" :theme="clue.negative ? 'default' : 'warning'" variant="light">{{ clue.negative ? '否定记录' : '风险线索' }}</t-tag></div><p>{{ cleanText(clue.header) }} · {{ cleanText(clue.text) }}</p><small>{{ clue.source }}</small></article></div></section>
             <section v-if="selectedCase.urgentEvidence?.length" class="detail-section"><h3>紧急线索</h3><div class="evidence-list"><article v-for="(clue, index) in selectedCase.urgentEvidence" :key="`${clue.code}-${index}`" class="evidence-item urgent-evidence"><strong>{{ clue.code }} · {{ cleanText(clue.text) }}</strong><small>{{ clue.source }}</small></article></div></section>
             <section class="detail-section support-section"><h3>行动与支持建议</h3><p>{{ cleanText(selectedCase.support) }}</p></section>
+            <section v-if="selectedCase.modelReview?.recommendations?.length" class="detail-section"><h3>模型建议依据</h3><div class="evidence-list"><article v-for="(recommendation, index) in selectedCase.modelReview.recommendations" :key="index" class="evidence-item"><p>{{ recommendation.text }}</p><small>{{ recommendation.sources.join('；') }}</small></article></div></section>
             <t-collapse><t-collapse-panel value="evidence" header="查看合并来源字段"><div class="raw-facts"><div v-for="(fact, index) in sourceDescription(selectedCase)" :key="`${fact.source}-${index}`" class="raw-fact"><strong>{{ fact.label }}</strong><span>{{ fact.value }}</span><small>{{ fact.source }}</small></div></div></t-collapse-panel></t-collapse>
           </div>
         </t-card>
       </aside>
     </section>
 
-    <footer class="page-footer"><span>数据来源 {{ loadedFiles.join('、') }}</span><span>本地联合研判 · {{ loadedSheetCount }} 张工作表参与</span></footer>
+    <footer class="page-footer"><span>数据来源 {{ loadedFiles.join('、') }}</span><span>结果已脱敏 · {{ batchMethod }} · {{ loadedSheetCount }} 张工作表参与</span></footer>
 
-    <div v-if="pickerVisible" class="picker-overlay" role="presentation" @click.self="pickerVisible = false" @keydown.esc="pickerVisible = false">
+    <div v-if="pickerVisible" class="picker-overlay" role="presentation" @click.self="closePicker" @keydown.esc="closePicker">
       <section class="picker-dialog" role="dialog" aria-modal="true" aria-labelledby="picker-title" tabindex="-1" autofocus>
         <header class="picker-header">
           <h2 id="picker-title">选择要联合研判的文件与工作表</h2>
-          <button class="picker-close" type="button" aria-label="关闭" @click="pickerVisible = false">×</button>
+          <button class="picker-close" type="button" aria-label="关闭" @click="closePicker">×</button>
         </header>
         <div class="picker-body">
           <p class="dialog-intro">一次选择的多个 Excel 文件会一起分析。系统按共同编号、证件号码或姓名关联记录，未关联的记录也会纳入研判。</p>
-          <div class="dialog-toolbar"><t-button size="small" variant="outline" @click="selectedSheetKeys = sheetChoices.map((sheet) => sheet.key)">全选工作表</t-button><t-button size="small" variant="outline" @click="selectedSheetKeys = []">清空选择</t-button><span>已选 {{ selectedSheetChoices.length }} 个工作表 · {{ new Set(selectedSheetChoices.map((sheet) => sheet.fileName)).size }} 个文件</span></div>
+          <div class="assessment-options">
+            <t-radio-group v-model="assessmentMode" :disabled="isAssessing"><t-radio value="rules">本地规则研判</t-radio><t-radio value="model">模型辅助研判</t-radio></t-radio-group>
+            <template v-if="assessmentMode === 'model'">
+              <p>后端按对象汇总跨表记录，调用配置的模型提取线索并计算双向分级。模型调用前会屏蔽直接身份字段，事件文本仍会发送至所配置的模型服务。</p>
+              <t-input v-model="accessToken" type="password" :disabled="isAssessing" placeholder="后端访问口令（后端配置后填写）" autocomplete="off" />
+              <p v-if="isAssessing" role="status">正在进行模型联合研判，可取消后调整导入范围。</p>
+            </template>
+          </div>
+          <div class="dialog-toolbar"><t-button size="small" variant="outline" :disabled="isAssessing" @click="selectedSheetKeys = sheetChoices.map((sheet) => sheet.key)">全选工作表</t-button><t-button size="small" variant="outline" :disabled="isAssessing" @click="selectedSheetKeys = []">清空选择</t-button><span>已选 {{ selectedSheetChoices.length }} 个工作表 · {{ new Set(selectedSheetChoices.map((sheet) => sheet.fileName)).size }} 个文件</span></div>
           <div class="row-link-option" :class="{ available: rowAlignmentAvailable }">
-            <t-checkbox v-model="alignByRow" :disabled="!rowAlignmentAvailable">按行顺序关联同一对象</t-checkbox>
+            <t-checkbox v-model="alignByRow" :disabled="!rowAlignmentAvailable || isAssessing">按行顺序关联同一对象</t-checkbox>
             <p v-if="rowAlignmentSuggested">检测到连续序号，且所选表的数据行数一致，已自动启用行对应关联。</p>
             <p v-else-if="rowAlignmentAvailable">仅当所选表记录顺序一致时启用。勾选后相同行号会合并为一个对象。</p>
             <p v-else>选择至少两个文件中记录数相同的工作表后，可按行顺序关联。字段匹配仍会自动执行。</p>
           </div>
-          <t-checkbox-group v-model="selectedSheetKeys" class="sheet-groups">
+          <t-checkbox-group v-model="selectedSheetKeys" class="sheet-groups" :disabled="isAssessing">
             <div v-for="(workbook, workbookIndex) in pendingWorkbooks" :key="workbook.name" class="sheet-file">
               <h3>{{ workbook.name }}<small>{{ workbook.sheets.length }} 张工作表</small></h3>
               <label v-for="(sheet, sheetIndex) in workbook.sheets" :key="`${workbookIndex}:${sheetIndex}`" class="sheet-row">
@@ -313,8 +368,8 @@ function sourceDescription(item) {
           <t-alert v-if="importError" theme="error" :message="importError" />
         </div>
         <footer class="picker-footer">
-          <t-button variant="outline" @click="pickerVisible = false">取消</t-button>
-          <t-button theme="primary" :disabled="!selectedSheetKeys.length" @click="importSelectedSheets">合并并联合研判</t-button>
+          <t-button variant="outline" @click="closePicker">{{ isAssessing ? '取消研判' : '取消' }}</t-button>
+          <t-button theme="primary" :loading="isAssessing" :disabled="!selectedSheetKeys.length" @click="importSelectedSheets">{{ isAssessing ? '联合研判中' : '合并并联合研判' }}</t-button>
         </footer>
       </section>
     </div>

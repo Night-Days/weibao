@@ -392,8 +392,11 @@ function calculateDirection(direction, units, links, flags, structured) {
  return {base,delta,score,low,high,coverage,level,provisional,label:['','低','中','高','极高'][level],triggers,pairStatus:links.filter(link => link.id.startsWith(direction === 'v' ? 'VE' : 'IE') && link.z === 1).map(link => link.id).join('、') || '无'};
 }
 
-function reviewCase(item) {
- const fields = structuredFields(item), extracted = contentEvidence(item), allCodes = Object.keys(genericCues);
+function reviewCase(item, modelExtraction = null) {
+ const fields = structuredFields(item), extracted = modelExtraction || contentEvidence(item), allCodes = Object.keys(genericCues);
+ for (const interaction of modelExtraction?.interactions || []) {
+  if (fields.pairStates[interaction.id] === undefined) fields.pairStates[interaction.id] = 1;
+ }
  const structured = allCodes.every(code => Object.prototype.hasOwnProperty.call(fields.units,code));
  const unitGrades = {...fields.units}, evidence = extracted.evidence;
  const supplemental = evidence.filter(clue => !clue.templateSummary);
@@ -468,6 +471,6 @@ function reviewCase(item) {
 
 function parseWorkbookSheets(entries, options = {}) {
  const sheets = Array.isArray(entries) ? entries : readWorkbookSheets(entries,'');
- return collectRelatedCases(sheets,options).map(reviewCase);
+ return collectRelatedCases(sheets,options).map(item => reviewCase(item));
 }
-export { readZipEntries, readWorkbookSheets, parseWorkbookSheets, sheetTable };
+export { readZipEntries, readWorkbookSheets, parseWorkbookSheets, sheetTable, collectRelatedCases, reviewCase, contentEvidence, cueNames, pairRules };

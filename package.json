@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "server": "node --env-file-if-exists=.env server/index.js",
+    "test:server": "node --test server/review.test.js"
   },
   "dependencies": {
     "tdesign-vue-next": "^1.14.0",
